@@ -1,26 +1,26 @@
 # 2020-05-31
-1、elasticsearch搭建与启动
-2、springboot集成elasticsearch
-Note：在这里没有参照网上的方法添加elasticsearch的依赖，而是利用httpclientUtil写了一个EsUtil，对elasticsearch的读写实际是发起的http请求
-3、代码思路
-1）需要能够解析配置文件中的自定义配置参数
-2）HttpClientUtil、EsUtil，可找到相关开源代码
-3）DocController与DocService
-4、debug
-**Request**
-`POST /api/v1/docs/hogwarts/mail/202005310511499702 HTTP/1.1`
-`Host: 127.0.0.1:8803`
-`Content-Type: application/json`
-
-`{`
-	`"id":"202005310511499702",`
-	`"createTime": "2020-05-31T05:11:49Z",`
-	`"sender":"chkinglee",`
-	`"receiver":"lilinzhen9702",`
-	`"content":"今天也是充满希望的一天"`
-`}`
-
-**Response**
+1、elasticsearch搭建与启动  
+2、springboot集成elasticsearch  
+Note：在这里没有参照网上的方法添加elasticsearch的依赖，而是利用httpclientUtil写了一个EsUtil，对elasticsearch的读写实际是发起的http请求\
+3、代码思路  
+1）需要能够解析配置文件中的自定义配置参数  
+2）HttpClientUtil、EsUtil，可找到相关开源代码  
+3）DocController与DocService  
+4、debug  
+**Request**  
+`POST /api/v1/docs/hogwarts/mail/202005310511499702 HTTP/1.1`  
+`Host: 127.0.0.1:8803`  
+`Content-Type: application/json`  
+  
+`{`  
+	`"id":"202005310511499702",`  
+	`"createTime": "2020-05-31T05:11:49Z",`  
+	`"sender":"chkinglee",`  
+	`"receiver":"lilinzhen9702",`  
+	`"content":"今天也是充满希望的一天"`  
+`}`  
+  
+**Response**  
 `{`
     `"code": 0,`
     `"message": "success",`
